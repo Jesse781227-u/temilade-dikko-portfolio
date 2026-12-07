@@ -39,6 +39,7 @@
       <a href="#top">Home</a>
       <a href="#about">About</a>
       <a href="#work">Portfolio</a>
+      <a href="#photo">Photography</a>
       <a href="#said">Testimonials</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -85,47 +86,57 @@
       <h2 class="h2 reveal">My best edits</h2>
       <div class="edits">
         <article class="edit reveal" style="--d:0.00s">
-          <button class="edit__media" type="button" data-start="4" aria-label="Play Opening with sound">
+          <button class="edit__media" type="button" data-src="assets/video/reel-01.mp4" data-start="0" aria-label="Play Reel 01 with sound">
+            <video muted playsinline loop preload="metadata" src="assets/video/reel-01.mp4"></video>
+            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
+          </button>
+          <h3>Reel 01</h3>
+        </article>
+        <article class="edit reveal" style="--d:0.06s">
+          <button class="edit__media" type="button" data-src="assets/video/reel-02.mp4" data-start="0" aria-label="Play Reel 02 with sound">
+            <video muted playsinline loop preload="metadata" src="assets/video/reel-02.mp4"></video>
+            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
+          </button>
+          <h3>Reel 02</h3>
+        </article>
+        <article class="edit reveal" style="--d:0.12s">
+          <button class="edit__media" type="button" data-src="assets/video/reel-03.mp4" data-start="0" aria-label="Play Reel 03 with sound">
+            <video muted playsinline loop preload="metadata" src="assets/video/reel-03.mp4"></video>
+            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
+          </button>
+          <h3>Reel 03</h3>
+        </article>
+        <article class="edit reveal" style="--d:0.00s">
+          <button class="edit__media" type="button" data-src="assets/video/temilade.mp4" data-start="4" data-window="4" aria-label="Play Event recap · opening with sound">
             <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=4,10"></video>
             <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
           </button>
-          <h3>Opening</h3>
+          <h3>Event recap · opening</h3>
         </article>
         <article class="edit reveal" style="--d:0.06s">
-          <button class="edit__media" type="button" data-start="14" aria-label="Play Arrival with sound">
-            <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=14,20"></video>
-            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
-          </button>
-          <h3>Arrival</h3>
-        </article>
-        <article class="edit reveal" style="--d:0.12s">
-          <button class="edit__media" type="button" data-start="26" aria-label="Play Details with sound">
-            <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=26,32"></video>
-            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
-          </button>
-          <h3>Details</h3>
-        </article>
-        <article class="edit reveal" style="--d:0.18s">
-          <button class="edit__media" type="button" data-start="38" aria-label="Play The look with sound">
+          <button class="edit__media" type="button" data-src="assets/video/temilade.mp4" data-start="38" data-window="38" aria-label="Play Event recap · the look with sound">
             <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=38,44"></video>
             <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
           </button>
-          <h3>The look</h3>
+          <h3>Event recap · the look</h3>
         </article>
-        <article class="edit reveal" style="--d:0.24s">
-          <button class="edit__media" type="button" data-start="50" aria-label="Play Crowd with sound">
-            <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=50,56"></video>
-            <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
-          </button>
-          <h3>Crowd</h3>
-        </article>
-        <article class="edit reveal" style="--d:0.30s">
-          <button class="edit__media" type="button" data-start="62" aria-label="Play Close with sound">
+        <article class="edit reveal" style="--d:0.12s">
+          <button class="edit__media" type="button" data-src="assets/video/temilade.mp4" data-start="62" data-window="62" aria-label="Play Event recap · close with sound">
             <video muted playsinline loop preload="metadata" src="assets/video/temilade.mp4#t=62,68"></video>
             <span class="edit__play"><svg class="ico"><use href="#i-play"/></svg></span>
           </button>
-          <h3>Close</h3>
+          <h3>Event recap · close</h3>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="photo" id="photo">
+    <div class="wrap">
+      <h2 class="h2 reveal">Product photography</h2>
+      <div class="photo__grid">
+        <img class="reveal" src="assets/img/product/sadoer.jpg" width="720" height="1280" alt="Sadoer coconut oil six-piece skincare set, photographed from above on a wooden table" loading="lazy">
+        <p class="photo__text reveal" style="--d:.08s">I also shoot products: clean, styled flat-lays and close-ups for online stores and social media.</p>
       </div>
     </div>
   </section>
@@ -177,7 +188,7 @@
 
 <div class="player" id="player" hidden>
   <button class="player__close" id="playerClose" type="button" aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button>
-  <video id="playerVideo" playsinline controls preload="none" src="assets/video/temilade.mp4"></video>
+  <video id="playerVideo" playsinline controls preload="none"></video>
 </div>
 
 <script type="module" src="/src/main.ts"></script>

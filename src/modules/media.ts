@@ -14,21 +14,22 @@ export function initMedia(): void {
 
   for (const tile of tiles) {
     const v = tile.querySelector('video');
-    const start = Number(tile.dataset.start);
+    const start = Number(tile.dataset.start ?? '0');
     if (v) {
       // media-fragment end isn't honoured by `loop`, so loop the 6 s window by hand
-      v.addEventListener('timeupdate', () => { if (v.currentTime >= start + 6) v.currentTime = start; });
+      if (tile.dataset.window) v.addEventListener('timeupdate', () => { if (v.currentTime >= start + 6) v.currentTime = start; });
       io.observe(tile);
     }
-    tile.addEventListener('click', () => open(start));
+    tile.addEventListener('click', () => open(tile.dataset.src ?? '', start));
   }
 
   const player = qs<HTMLElement>('#player');
   const video = qs<HTMLVideoElement>('#playerVideo');
   const close = qs<HTMLButtonElement>('#playerClose');
-  const open = (at: number): void => {
+  const open = (src: string, at: number): void => {
     if (!player || !video) return;
     player.hidden = false;
+    if (video.getAttribute('src') !== src) { video.setAttribute('src', src); video.load(); }
     const go = (): void => { video.currentTime = at; void video.play().catch(() => {}); };
     if (video.readyState >= 1) go(); else { video.preload = 'auto'; video.addEventListener('loadedmetadata', go, { once: true }); video.load(); }
     close?.focus();

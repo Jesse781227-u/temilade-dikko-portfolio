@@ -137,3 +137,10 @@ section { position: relative; }
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   }
+
+/* Product photography */
+.photo { padding: clamp(80px, 10vw, 140px) 0 0; }
+.photo__grid { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; }
+.photo__grid img { width: 100%; border-radius: 4px; }
+.photo__text { color: var(--text); font-size: clamp(18px, 1.7vw, 24px); line-height: 1.5; max-width: 30ch; }
+@media (max-width: 860px) { .photo__grid { grid-template-columns: minmax(0, 1fr); } }
