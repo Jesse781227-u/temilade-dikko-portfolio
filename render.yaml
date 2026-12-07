@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: temilade-dikko-portfolio
+    buildCommand: npm i -g pnpm && pnpm install --frozen-lockfile && pnpm build
+    staticPublishPath: ./dist

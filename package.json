@@ -1,0 +1,17 @@
+{
+  "name": "temilade-dikko-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Temilade Dikko — video editor, Ibadan. Vite + strict TypeScript.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.3.8"
+  }
+}

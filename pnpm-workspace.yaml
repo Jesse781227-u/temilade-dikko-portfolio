@@ -1,0 +1,11 @@
+packages:
+  - '.'
+
+# Don't re-verify/reinstall node_modules before every `pnpm dev` / `pnpm build`.
+verifyDepsBeforeRun: false
+
+# esbuild ships its platform binary through an optional dependency; its
+# postinstall only verifies that binary, so skipping it is safe and keeps
+# `pnpm install` quiet (the bundle builds fine — see README).
+ignoredBuiltDependencies:
+  - esbuild
